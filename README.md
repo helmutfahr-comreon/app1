@@ -1,11 +1,11 @@
 # App1
 
-Welcmoe to App1 — a simple Python greeting utility.
+Welcome to App1 — a simple Python greeting utility.
 
 ## Features
 
 - Greet any user by name
-- Supports custum messages
+- Supports custom messages
 - Easy to use from the command line
 
 ## Usage
@@ -15,7 +15,7 @@ python hello.py --name Alice
 python hello.py --name Alice --message "Good morning"
 ```
 
-## Instalation
+## Installation
 
 No dependencies required. Just Python 3.8+.
 
